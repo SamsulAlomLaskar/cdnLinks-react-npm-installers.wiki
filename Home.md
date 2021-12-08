@@ -12,3 +12,6 @@
 3. To install react-bootstrap
     * npm install react-bootstrap bootstrap@5.1.3
     * CSS - import 'bootstrap/dist/css/bootstrap.min.css';
+
+4. Colorful console 
+   * npm i console-log-plus
