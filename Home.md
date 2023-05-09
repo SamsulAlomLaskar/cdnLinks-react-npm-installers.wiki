@@ -15,3 +15,8 @@
 
 4. Colorful console 
    * npm i console-log-plus
+
+5. To stop a running process in gitbash> rm -f ./.git/index.lock
+
+
+
