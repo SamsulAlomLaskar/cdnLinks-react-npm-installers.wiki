@@ -18,5 +18,6 @@
 
 5. To stop a running process in gitbash> rm -f ./.git/index.lock
 
-
-
+* to stop the cors-error 
+     1. win + r (run) 
+     2. chrome.exe --user-data-dir="C://Chrome dev session" --disable-web-security
